@@ -1,0 +1,3 @@
+Cloud computing provides online services.
+It offers storage and computing resources.
+Users can access services through the internet.
