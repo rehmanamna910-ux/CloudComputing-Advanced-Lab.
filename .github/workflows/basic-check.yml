@@ -1,0 +1,11 @@
+name: Basic repository check
+
+on: [push]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Show a success message
+        run: echo "Cloud Computing lab workflow ran successfully"
